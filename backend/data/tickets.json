@@ -1,0 +1,22 @@
+[
+  {
+    "id": "680a946a-b0c8-4040-ba6c-6928d20ac59a",
+    "title": "заявка1",
+    "description": "чтото случилос",
+    "status": "in_progress",
+    "priority": "high",
+    "address": "Название, 1",
+    "createdAt": "2026-05-12T17:47:04.787Z",
+    "updatedAt": "2026-05-12T17:47:27.323Z"
+  },
+  {
+    "id": "cd4b1eb4-36a7-487e-a6c8-3412f9715d1b",
+    "title": "заявка_2",
+    "description": "что-то сломалось",
+    "status": "new",
+    "priority": "medium",
+    "address": "Улица, 7",
+    "createdAt": "2026-05-12T17:48:44.911Z",
+    "updatedAt": "2026-05-12T17:48:44.911Z"
+  }
+]
